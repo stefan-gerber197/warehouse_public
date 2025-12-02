@@ -1,0 +1,39 @@
+direction: right
+
+client: {
+  shape: "rectangle"
+  label: "User Client"
+  JavaScript: {
+    label: "JavaScript\nThree.js"
+    shape: circle
+  }
+  CSS: {
+    label: "CSS"
+    shape: circle
+  }
+}
+
+server: {
+  shape: rectangle
+  label: "Linode Cloud Computer"
+  Apache: {
+    label: "Apache Web Server"
+    shape: circle
+  }
+  PHP: {
+    label: "PHP Modules"
+    shape: circle
+  }
+}
+
+database: {
+  shape: rectangle
+  label: "Database"
+  MySQL: {
+    label: "MySQL Server"
+    shape: cylinder
+  }
+}
+
+client -- "HTTP" -> server
+server -- "localhost" -> database
